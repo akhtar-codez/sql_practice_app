@@ -1,0 +1,17 @@
+{
+  "framework": null,
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "rewrites":[
+    {"source":"/sheet","destination":"/index.html"},
+    {"source":"/QueryBlocks.html","destination":"/index.html"},
+    {"source":"/api/bank","destination":"/bank.json"}
+  ],
+  "headers":[
+    {"source":"/(.*)","headers":[
+      {"key":"X-Content-Type-Options","value":"nosniff"},
+      {"key":"Referrer-Policy","value":"strict-origin-when-cross-origin"},
+      {"key":"Cache-Control","value":"no-cache, must-revalidate"}
+    ]}
+  ]
+}
